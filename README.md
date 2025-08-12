@@ -48,6 +48,11 @@ Key endpoints:
 1) Clone and create a virtual environment
 ```bash
 # from the project root
+git clone https://github.com/Rukundo-Bahati/Core_Backend_API.git
+
+cd Core_Backend_API
+
+# from the project root
 python -m venv venv
 # Windows PowerShell
 venv\\Scripts\\Activate.ps1
